@@ -1,0 +1,12 @@
+foot
+zsh
+zsh-completions
+zsh-autosuggestions
+zsh-syntax-highlighting
+fastfetch
+ttf-jetbrains-mono
+fzf
+eza
+git
+neovim
+less

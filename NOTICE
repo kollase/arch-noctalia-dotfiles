@@ -1,0 +1,10 @@
+The Umbriel configuration is derived from the upstream starting configuration:
+https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml
+Copyright (c) 2026 Noctalia. MIT License (included in LICENSE).
+
+home/.config/foot/themes/noctalia is a generated color-palette snapshot from
+Noctalia's built-in Foot template. Noctalia regenerates it for the active theme.
+https://github.com/noctalia-dev/noctalia
+
+This repository is a personal configuration collection and is not an official
+Arch Linux, Noctalia, Umbriel, Foot, Zsh, or Lenovo distribution.

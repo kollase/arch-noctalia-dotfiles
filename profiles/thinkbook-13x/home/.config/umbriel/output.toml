@@ -1,0 +1,4 @@
+# ThinkBook 13x G4 IMH internal display: 2880x1920, 60 Hz.
+# Logical size at scale 1.5: 1920x1280. Adjust the connector for your hardware.
+[output.eDP-1]
+scale = 1.5

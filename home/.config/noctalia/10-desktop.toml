@@ -1,0 +1,12 @@
+# Explicit visual choices; other settings follow Noctalia 5.6 defaults.
+[theme]
+source = "builtin"
+builtin = "Noctalia"
+mode = "dark"
+terminal_colors = "palette"
+sync_color_scheme = true
+
+[dock]
+enabled = true
+auto_hide = true
+icon_size = 36

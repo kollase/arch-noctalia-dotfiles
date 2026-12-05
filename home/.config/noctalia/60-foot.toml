@@ -1,0 +1,3 @@
+# Built-in terminal template follows the laptop's active Noctalia palette.
+[theme.templates]
+builtin_ids = ["foot"]
